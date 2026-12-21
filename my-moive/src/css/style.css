@@ -1,0 +1,140 @@
+@import "tailwindcss";
+
+
+/* Movie Card Hover */
+.movie-card {
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.movie-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Movie Image */
+.movie-card img {
+  display: block;
+}
+
+/* Movie Title */
+.movie-card h2 {
+  margin: 0;
+  padding: 12px;
+  font-size: 17px;
+  font-weight: bold;
+}
+
+/* Movie Rating */
+.movie-card p {
+  padding: 0 12px 10px;
+  color: #666;
+  font-size: 14px;
+}
+
+/* Movie Section */
+.movie-section {
+  padding: 15px;
+}
+
+/* Search Input */
+input {
+  padding: 9px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  outline: none;
+}
+
+/* Search Button */
+button {
+  padding: 9px 15px;
+  background-color: #087ea4;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #065f7d;
+}
+
+
+/* Movie Card */
+
+.movie-card {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  text-align: center;
+}
+
+/* Movie Poster */
+
+.movie-card img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+}
+
+/* Movie Details */
+
+.movie-details {
+  padding: 12px;
+}
+
+.movie-details h3 {
+  font-size: 18px;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.movie-details p {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+/* View Movie Button */
+
+.movie-link a {
+  display: inline-block;
+  background-color: #087ea4;
+  color: white;
+  text-decoration: none;
+  padding: 8px 18px;
+  border-radius: 5px;
+}
+
+.movie-link a:hover {
+  background-color: #065f7d;
+}
+
+
+/* Movie Section */
+
+.movie-section {
+  width: 90%;
+  margin: 20px auto;
+  padding: 20px;
+}
+
+/* Movie Heading */
+
+.movie-heading {
+  font-size: 28px;
+  text-align: center;
+  text-transform: uppercase;
+  padding: 15px;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+/* Movie Container */
+
+.movie-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
