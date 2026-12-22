@@ -40,7 +40,7 @@ const movieRoute = (
              {/* //http:localhost:5173/search/test */}
         <Route path="/search/:movieNameUser" element={<Searchmovie />} />
          <Route path="/Comp1" element={<Comp1 p1="100" p2="200" p3="Hello" />} />
-        <Route path="comp2" element={<Comp2 />} />
+        {/* <Route path="comp2" element={<Comp2 />} />
         <Route path="comp3" element={<Comp3 />} />
         <Route path="comp4" element={<Comp4/>} />
         <Route path="comp6" element={<Comp6/>} />
@@ -58,7 +58,7 @@ const movieRoute = (
 
         
         
-         <Route path="comp5" element={<Comp5/>} />
+         <Route path="comp5" element={<Comp5/>} /> */}
 
 
 

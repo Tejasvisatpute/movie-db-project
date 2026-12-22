@@ -49,14 +49,14 @@ function Header() {
               </Link>
             </li>
 
-            <li className="ps-2 pe-2">
+            {/* <li className="ps-2 pe-2">
               <Link to="/parent">memo func</Link>
 
             </li>
              <li className="ps-2 pe-2">
               <Link to="/parent1">usememo</Link>
 
-            </li>
+            </li> */}
 
             <li className="flex gap-2">
               <input
